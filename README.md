@@ -1,2 +1,1 @@
-# ISAA
-ISAA Test Site
+# isaa-static-site
